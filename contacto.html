@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto — Seminuevos Sánchez</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; color: #222; }
+    header { background: #1a1a1a; color: white; padding: 15px 20px; }
+    header h1 { margin: 0; font-size: 1.4rem; }
+    header p { margin: 4px 0 0; font-size: 0.85rem; color: #aaa; }
+    nav { background: #c0392b; padding: 10px 20px; display: flex; gap: 15px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-size: 0.9rem; }
+    nav a:hover { text-decoration: underline; }
+    .container { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+    h2 { color: #c0392b; border-bottom: 2px solid #c0392b; padding-bottom: 6px; }
+    p { line-height: 1.7; }
+    .info-box { background: white; border: 1px solid #ddd; padding: 20px; margin-bottom: 20px; }
+    .info-box p { margin: 6px 0; }
+    label { display: block; margin-top: 12px; font-size: 0.9rem; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #ccc; font-size: 0.9rem; box-sizing: border-box; }
+    textarea { height: 110px; resize: vertical; }
+    .submit { display: inline-block; margin-top: 15px; background: #c0392b; color: white; padding: 9px 22px; text-decoration: none; font-size: 0.9rem; }
+    .maps { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 10px; }
+    .maps iframe { width: 100%; height: 300px; border: none; display: block; }
+    .map-label { font-weight: bold; font-size: 0.85rem; margin-bottom: 5px; }
+    @media(max-width:600px){ .maps { grid-template-columns: 1fr; } }
+    footer { background: #1a1a1a; color: #aaa; text-align: center; padding: 20px; margin-top: 40px; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+<header style="display:flex; align-items:center; gap:20px; flex-wrap:wrap;">
+  
+  <div style="flex-shrink:0;">
+    <img src="logo.webp" alt="Logo Seminuevos Sánchez" style="width:110px; height:70px; object-fit:contain; border-radius:6px;">
+  </div>
+
+  <div>
+    <h1 style="margin:0; font-size:1.4rem;">Seminuevos Sánchez</h1>
+    <p style="margin:4px 0 0; font-size:0.85rem; color:#aaa;">
+      Av 5 de Febrero #99, Valle de Juárez, Jalisco 49540 |
+      Tel: <a href="tel:3825710062" style="color:#e74c3c">382 571 0062</a>
+    </p>
+  </div>
+
+</header>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="inventario.html">Inventario</a>
+  <a href="autos.html">Autos Destacados</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="container">
+
+  <h2>Información de Contacto</h2>
+  <div class="info-box">
+    <p>📍 <strong>Dirección:</strong> Av 5 de Febrero #99, Valle de Juárez, Jalisco, 49540</p>
+    <p>📞 <strong>Teléfono:</strong> <a href="tel:3825710062" style="color:#c0392b">382 571 0062</a></p>
+    <p>🕐 <strong>Lunes–Viernes:</strong> 9:00 am – 7:00 pm</p>
+    <p>🕐 <strong>Sábado:</strong> 9:00 am – 5:00 pm</p>
+    <p>🕐 <strong>Domingo:</strong> 10:00 am – 3:00 pm</p>
+  </div>
+
+  <h2>Envíanos un Mensaje</h2>
+  <label>Nombre</label>
+  <input type="text" placeholder="Tu nombre"/>
+
+  <label>Correo electrónico</label>
+  <input type="email" placeholder="tucorreo@ejemplo.com"/>
+
+  <label>Asunto</label>
+  <select>
+    <option value="">Selecciona...</option>
+    <option>Información sobre un auto</option>
+    <option>Quiero vender mi auto</option>
+    <option>Consulta general</option>
+  </select>
+
+  <label>Mensaje</label>
+  <textarea placeholder="Escribe tu mensaje aquí..."></textarea>
+
+  <a href="/cdn-cgi/l/email-protection#354650585c5b4050435a4646545b565d504f755258545c591b565a58" class="submit">Enviar por correo</a>
+  <p style="font-size:0.8rem; color:#777; margin-top:8px">Al hacer clic se abrirá tu aplicación de correo.</p>
+
+  <h2>Cómo Llegar</h2>
+  <div class="maps">
+    <div>
+      <div class="map-label">📍 Mapa</div>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d468.84295597944146!2d-102.9479237196714!3d19.93520472471801!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842f06633f805433%3A0xbb4a964967e02f3b!2sSEMINUEVOS%20SANCHEZ!5e0!3m2!1ses!2sus!4v1773349595151!5m2!1ses!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div>
+      <div class="map-label">🚶 Street View</div>
+      <iframe src="https://www.google.com/maps/embed?pb=!4v1773349559037!6m8!1m7!1srNmno8ItDngRpK1PPDXI0g!2m2!1d19.93520472471801!2d-102.9479237196714!3f32.41872!4f0!5f0.7820865974627469" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 Seminuevos Sánchez · Valle de Juárez, J

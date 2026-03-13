@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Autos Destacados — Seminuevos Sánchez</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; color: #222; }
+    header { background: #1a1a1a; color: white; padding: 15px 20px; }
+    header h1 { margin: 0; font-size: 1.4rem; }
+    header p { margin: 4px 0 0; font-size: 0.85rem; color: #aaa; }
+    nav { background: #c0392b; padding: 10px 20px; display: flex; gap: 15px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-size: 0.9rem; }
+    nav a:hover { text-decoration: underline; }
+    .container { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+    h2 { color: #c0392b; border-bottom: 2px solid #c0392b; padding-bottom: 6px; }
+    .destacado { background: white; border: 1px solid #ddd; margin-bottom: 20px; display: flex; gap: 0; }
+    .destacado img { width: 280px; height: 200px; object-fit: cover; flex-shrink: 0; }
+    .destacado-info { padding: 20px; }
+    .destacado-info h3 { margin: 0 0 8px; color: #1a1a1a; }
+    .destacado-info p { margin: 4px 0; font-size: 0.9rem; color: #555; }
+    .destacado-info a { display: inline-block; margin-top: 12px; background: #c0392b; color: white; padding: 7px 16px; text-decoration: none; font-size: 0.85rem; }
+    @media(max-width:600px){ .destacado { flex-direction: column; } .destacado img { width: 100%; } }
+    footer { background: #1a1a1a; color: #aaa; text-align: center; padding: 20px; margin-top: 40px; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+
+<header style="display:flex; align-items:center; gap:20px; flex-wrap:wrap;">
+  
+  <div style="flex-shrink:0;">
+    <img src="logo.webp" alt="Logo Seminuevos Sánchez" style="width:110px; height:70px; object-fit:contain; border-radius:6px;">
+  </div>
+
+  <div>
+    <h1 style="margin:0; font-size:1.4rem;">Seminuevos Sánchez</h1>
+    <p style="margin:4px 0 0; font-size:0.85rem; color:#aaa;">
+      Av 5 de Febrero #99, Valle de Juárez, Jalisco 49540 |
+      Tel: <a href="tel:3825710062" style="color:#e74c3c">382 571 0062</a>
+    </p>
+  </div>
+
+</header>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="inventario.html">Inventario</a>
+  <a href="autos.html">Autos Destacados</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="container">
+  <h2>Autos Destacados</h2>
+  <p>Selección especial de vehículos que recomendamos esta semana.</p>
+
+  <div class="destacado">
+    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600&auto=format&fit=crop&q=70" alt="Porsche Boxster"/>
+    <div class="destacado-info">
+      <h3>Porsche Boxster S</h3>
+      <p><strong>Motor:</strong> Boxer 6 cil. 3.4L — 310 HP</p>
+      <p><strong>Transmisión:</strong> Manual 6 velocidades</p>
+      <p><strong>Kilometraje:</strong> 95,000 km</p>
+      <p><strong>Color:</strong> Plata</p>
+      <p>Una joya europea en excelente estado. Ideal para quien busca algo diferente con calidad alemana.</p>
+      <a href="contacto.html">Solicitar información</a>
+    </div>
+  </div>
+
+  <div class="destacado">
+    <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=600&auto=format&fit=crop&q=70" alt="Camaro"/>
+    <div class="destacado-info">
+      <h3>Chevrolet Camaro 2010</h3>
+      <p><strong>Motor:</strong> V8 6.2L</p>
+      <p><strong>Transmisión:</strong> Manual</p>
+      <p><strong>Kilometraje:</strong> 125,000 km</p>
+      <p><strong>Color:</strong> Negro</p>
+      <p>Muscle car americano icónico. Motor V8 potente con sonido único.</p>
+      <a href="contacto.html">Solicitar información</a>
+    </div>
+  </div>
+
+  <div class="destacado">
+    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&auto=format&fit=crop&q=70" alt="Ford F-100"/>
+    <div class="destacado-info">
+      <h3>Ford F-100 Clásica</h3>
+      <p><strong>Motor:</strong> V8 5.0L</p>
+      <p><strong>Transmisión:</strong> Manual</p>
+      <p><strong>Estado:</strong> Restaurada</p>
+      <p><strong>Color:</strong> Azul</p>
+      <p>Camioneta clásica americana restaurada con cariño. Perfecta para coleccionistas.</p>
+      <a href="contacto.html">Solicitar información</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 Seminuevos Sánchez · Valle de Juárez, Jalisco · 382 571 0062
+</footer>
+
+</body>
+</html>
